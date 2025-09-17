@@ -1,0 +1,14 @@
+#include "stdio.h"
+void main()
+{
+    int i,count=0;
+    char str[50];
+    printf("Enter string:");
+    gets(str);
+    for(i=0;str[i]!='\0';i++)
+    {
+        count++;
+
+    }
+      printf("Lenght is:%d:",count);
+}

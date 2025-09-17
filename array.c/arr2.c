@@ -1,0 +1,13 @@
+#include "stdio.h"
+void main()
+{
+    int arr[5]={2 , 4, 6, 8, 1,};
+    int min=arr[0];
+    for(int i=0;i<5;i++){
+    if(min>arr[i]){
+    min=arr[i];
+    }
+   } 
+        printf("Minimume number in arry %d\n",min);
+    
+} 
